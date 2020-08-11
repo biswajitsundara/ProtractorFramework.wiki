@@ -22,8 +22,12 @@ The package.json file in angular projects is like the pom.xml in maven projects.
 ## Note
 By default jasmine doesn't understand typescript, so we are adding these two dependencies
 <pre>"@types/jasmine": "2.5.41",
-`"@types/jasminewd2": "^2.0.0",
+"@types/jasminewd2": "^2.0.0",
 </pre>
+whenever we see something like @types/ that means we are adding some support for Typescript
 
-
-
+## node_modules
+* Once the `npm install` command is completed. It will create a new folder `node_modules` and put all the dependencies in this folder
+* Please note all the installed dependencies are local to the project.
+* Means if we create another project then we need to create another `package.json` file & run `npm install` 
+* If anything goes wrong then delete this `node_modules` folder & then run the `npm install` again
