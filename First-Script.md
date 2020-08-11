@@ -49,7 +49,6 @@ exports.config = {
 
 ## Run the script
 ### Start Selenium Server
-First we need to start the selenium server. Create a new terminal in visual studio and then run the command 
-`webdriver-manager start`
+To start the selenium server first, create a new terminal in visual studio and run the command `webdriver-manager start`
 ### Run the Configuration file
 Then run the protractor config file. Create another terminal and run the command `protractor conf.js`
