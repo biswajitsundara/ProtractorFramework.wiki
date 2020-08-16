@@ -1,4 +1,4 @@
-The package.json file in angular projects is like the pom.xml in maven projects. It contains dependencies, project properties, description, author, scripts etc.
+The **package.json** file in angular projects is like the pom.xml in maven projects. It contains dependencies, project properties, description, author, scripts etc.
 
 * Open blank folder in visual studio editor
 * Go to terminal and type `npm init` to create `package.json`
